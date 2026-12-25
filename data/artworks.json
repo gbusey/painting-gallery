@@ -1,5 +1,16 @@
 [
   {
+    "id": "warp",
+    "title": "Warp",
+    "artist": "Garrett",
+    "date": "2026-11-13",
+    "alt": "Two ships traveling through space",
+    "width": 2400,
+    "height": 1704,
+    "thumbnail": "assets/artwork/warp/thumbnail.webp",
+    "image": "assets/artwork/warp/full.webp"
+  },
+  {
     "id": "campfire",
     "title": "Campfire",
     "artist": "Garrett",
