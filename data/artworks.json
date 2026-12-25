@@ -1,5 +1,16 @@
 [
   {
+    "id": "campfire",
+    "title": "Campfire",
+    "artist": "Garrett",
+    "date": "2026-11-06",
+    "alt": "A campfire at sundown.",
+    "width": 1700,
+    "height": 2400,
+    "thumbnail": "assets/artwork/campfire/thumbnail.webp",
+    "image": "assets/artwork/campfire/full.webp"
+  },
+  {
     "id": "castle",
     "title": "Castle",
     "artist": "Garrett",
